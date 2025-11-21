@@ -1,0 +1,12 @@
+"""
+comentario
+de
+multiples
+lineas
+"""
+'''
+cometario
+de
+multiples
+lineas
+'''
